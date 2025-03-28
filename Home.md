@@ -1,1 +1,1 @@
-Welcome to the homelab wiki!
+Welcome to the homelab wiki! :3
